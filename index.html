@@ -1,1 +1,141 @@
-Hey There
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>mountain3th</title>
+  <meta name="description" content="mountain3th 的小产品：OriginNavi、LLM Admin、OutOfCocoon。">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #FAF8F3;
+      --text: #1E2321;
+      --muted: #5E6660;
+      --line: #DED8CA;
+      --accent: #2E6C63;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #14181A;
+        --text: #ECE9E2;
+        --muted: #ACB4AF;
+        --line: #30383A;
+        --accent: #9BD6CA;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      line-height: 1.7;
+      display: flex;
+      justify-content: center;
+    }
+    main {
+      width: min(620px, calc(100% - 48px));
+      padding: clamp(48px, 12vh, 108px) 0 56px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 22px;
+      font-weight: 650;
+      letter-spacing: -0.01em;
+    }
+    .intro {
+      margin: 0 0 42px;
+      color: var(--muted);
+      font-size: 15px;
+    }
+    .products {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      border-top: 1px solid var(--line);
+    }
+    .products li { border-bottom: 1px solid var(--line); }
+    .products a {
+      display: flex;
+      align-items: baseline;
+      gap: 10px 18px;
+      padding: 18px 2px;
+      color: inherit;
+      text-decoration: none;
+    }
+    .name {
+      flex: 0 0 128px;
+      font-size: 16px;
+      font-weight: 600;
+      transition: color 0.15s ease;
+    }
+    .desc {
+      flex: 1;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .arrow {
+      color: var(--muted);
+      font-size: 14px;
+      transition: color 0.15s ease, transform 0.15s ease;
+    }
+    .products a:hover .name,
+    .products a:hover .arrow { color: var(--accent); }
+    .products a:hover .arrow { transform: translate(2px, -2px); }
+    footer {
+      margin-top: 36px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    footer a { color: inherit; text-decoration: none; }
+    footer a:hover { color: var(--accent); }
+    @media (max-width: 520px) {
+      main {
+        width: min(620px, calc(100% - 40px));
+        padding-top: 56px;
+      }
+      .products a {
+        flex-wrap: wrap;
+        gap: 2px 10px;
+        padding: 16px 2px;
+      }
+      .name { flex: 0 0 auto; }
+      .desc { flex: 1 1 100%; }
+      .arrow { order: 2; margin-left: auto; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>mountain3th</h1>
+    <p class="intro">做一些小工具。</p>
+    <ul class="products">
+      <li>
+        <a href="https://suda.mountainking.lol/" target="_blank" rel="noopener">
+          <span class="name">OriginNavi</span>
+          <span class="desc">原文速达：一键找出一篇文章里提到的官网与文献</span>
+          <span class="arrow" aria-hidden="true">↗</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://llmadmin.dev/" target="_blank" rel="noopener">
+          <span class="name">LLM Admin</span>
+          <span class="desc">管理多模型 API 的 AI 网关</span>
+          <span class="arrow" aria-hidden="true">↗</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://mountain3th.github.io/outofcocoon/" target="_blank" rel="noopener">
+          <span class="name">OutOfCocoon</span>
+          <span class="desc">茧外：本地优先的跨平台信息源聚合阅读器</span>
+          <span class="arrow" aria-hidden="true">↗</span>
+        </a>
+      </li>
+    </ul>
+    <footer>
+      <a href="https://github.com/mountain3th" target="_blank" rel="noopener">GitHub ↗</a>
+    </footer>
+  </main>
+</body>
+</html>
