@@ -96,13 +96,16 @@
         padding-top: 56px;
       }
       .products a {
-        flex-wrap: wrap;
-        gap: 2px 10px;
-        padding: 16px 2px;
+        position: relative;
+        display: block;
+        padding: 16px 28px 16px 2px;
       }
-      .name { flex: 0 0 auto; }
-      .desc { flex: 1 1 100%; }
-      .arrow { order: 2; margin-left: auto; }
+      .name, .desc { display: block; }
+      .arrow {
+        position: absolute;
+        top: 19px;
+        right: 2px;
+      }
     }
   </style>
 </head>
